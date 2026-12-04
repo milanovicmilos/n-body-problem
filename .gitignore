@@ -1,0 +1,7 @@
+# Build outputs and caches
+rust/target/
+__pycache__/
+*.pyc
+
+# Generated animation frames (GIFs are kept)
+output/visualisation/**/frame_*.png
